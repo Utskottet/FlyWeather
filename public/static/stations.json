@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:54:58.890Z",
+  "generatedAt": "2026-11-29T12:03:19.400Z",
   "providers": [
     {
       "id": "smhi",
@@ -4073,8 +4073,8 @@
       "provider": "viva",
       "id": "20",
       "name": "Ymer",
-      "lat": 65.5727,
-      "lon": 22.1704,
+      "lat": 65.572727,
+      "lon": 22.170408,
       "stationType": "Sjöfartsverket ViVa",
       "locationSource": "ViVa station catalogue"
     },
