@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T21:16:39.994Z",
+  "generatedAt": "2026-12-03T02:29:26.779Z",
   "providers": [
     {
       "id": "smhi",
       "name": "SMHI",
       "status": "ok",
-      "stationCount": 183,
+      "stationCount": 179,
       "note": "Active stations publishing both wind speed and direction."
     },
     {
@@ -2235,18 +2235,6 @@
       "locationSource": "SMHI station catalogue"
     },
     {
-      "key": "smhi:161940@60",
-      "provider": "smhi",
-      "id": "161940@60",
-      "name": "Boden",
-      "lat": 65.814,
-      "lon": 21.635,
-      "stationType": "SMHI, ten-minute mean reported hourly",
-      "intervalMinutes": 60,
-      "gustAvailable": true,
-      "locationSource": "SMHI station catalogue"
-    },
-    {
       "key": "smhi:162790",
       "provider": "smhi",
       "id": "162790",
@@ -2337,18 +2325,6 @@
       "name": "Tjåkaape",
       "lat": 66.309,
       "lon": 19.21,
-      "stationType": "SMHI, ten-minute mean reported hourly",
-      "intervalMinutes": 60,
-      "gustAvailable": true,
-      "locationSource": "SMHI station catalogue"
-    },
-    {
-      "key": "smhi:170860@60",
-      "provider": "smhi",
-      "id": "170860@60",
-      "name": "Jokkmokk Flygplats",
-      "lat": 66.491,
-      "lon": 20.142,
       "stationType": "SMHI, ten-minute mean reported hourly",
       "intervalMinutes": 60,
       "gustAvailable": true,
@@ -3219,18 +3195,6 @@
       "locationSource": "SMHI station catalogue"
     },
     {
-      "key": "smhi:84340@60",
-      "provider": "smhi",
-      "id": "84340@60",
-      "name": "Axstål",
-      "lat": 58.571,
-      "lon": 14.557,
-      "stationType": "SMHI, ten-minute mean reported hourly",
-      "intervalMinutes": 60,
-      "gustAvailable": true,
-      "locationSource": "SMHI station catalogue"
-    },
-    {
       "key": "smhi:84520",
       "provider": "smhi",
       "id": "84520",
@@ -3261,18 +3225,6 @@
       "name": "Linköping-Malmslätt",
       "lat": 58.398,
       "lon": 15.523,
-      "stationType": "SMHI, ten-minute mean reported hourly",
-      "intervalMinutes": 60,
-      "gustAvailable": true,
-      "locationSource": "SMHI station catalogue"
-    },
-    {
-      "key": "smhi:85390@60",
-      "provider": "smhi",
-      "id": "85390@60",
-      "name": "Kvarn",
-      "lat": 58.645,
-      "lon": 15.434,
       "stationType": "SMHI, ten-minute mean reported hourly",
       "intervalMinutes": 60,
       "gustAvailable": true,
@@ -3913,7 +3865,7 @@
       "provider": "viva",
       "id": "17",
       "name": "Atle",
-      "lat": 65.5718,
+      "lat": 65.5717,
       "lon": 22.171,
       "stationType": "Sjöfartsverket ViVa",
       "locationSource": "ViVa station catalogue"
@@ -4183,8 +4135,8 @@
       "provider": "viva",
       "id": "21",
       "name": "Ale",
-      "lat": 65.569723,
-      "lon": 22.172566,
+      "lat": 65.569725,
+      "lon": 22.172562,
       "stationType": "Sjöfartsverket ViVa",
       "locationSource": "ViVa station catalogue"
     },
