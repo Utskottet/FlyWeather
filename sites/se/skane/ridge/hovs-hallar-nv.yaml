@@ -10,7 +10,7 @@ coordinates:
 sector:
   ranges:
     - from_deg: 285
-      to_deg: 350
+      to_deg: 12
       margin_under_deg: 11.25
       margin_over_deg: 11.25
   verified: true
@@ -33,4 +33,4 @@ last_edited_by: edvin buregren
 parking:
   lat: 56.468245
   lon: 12.707537
-last_edited_at: 2026-12-12T15:10:53.054Z
+last_edited_at: 2026-12-12T17:34:20.558Z
