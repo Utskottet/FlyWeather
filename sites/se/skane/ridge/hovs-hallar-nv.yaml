@@ -10,7 +10,7 @@ coordinates:
 sector:
   ranges:
     - from_deg: 285
-      to_deg: 350
+      to_deg: 10
       margin_under_deg: 11.25
       margin_over_deg: 11.25
   verified: true
@@ -29,8 +29,8 @@ warnings:
 links:
   - label: CPS listing
     url: https://www.cps.to/flygstallen/nv-hovshallar/
-last_edited_by: edvin burgren
+last_edited_by: edvin buregren
 parking:
   lat: 56.468245
   lon: 12.707537
-last_edited_at: 2026-09-20T18:16:59.539Z
+last_edited_at: 2026-12-12T15:09:43.048Z
