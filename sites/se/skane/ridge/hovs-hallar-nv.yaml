@@ -1,7 +1,7 @@
 schema_version: 2
 id: hovs-hallar-nv
-name: Hovs Hallar NV
-short_name: Hovet NV
+name: "Hovs Hallar "
+short_name: "Hovet "
 coordinates:
   lat: 56.46379
   lon: 12.70863
@@ -10,7 +10,7 @@ coordinates:
 sector:
   ranges:
     - from_deg: 285
-      to_deg: 10
+      to_deg: 350
       margin_under_deg: 11.25
       margin_over_deg: 11.25
   verified: true
@@ -33,4 +33,4 @@ last_edited_by: edvin buregren
 parking:
   lat: 56.468245
   lon: 12.707537
-last_edited_at: 2026-12-12T15:09:43.048Z
+last_edited_at: 2026-12-12T15:10:53.054Z
