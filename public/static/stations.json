@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:28:30.054Z",
+  "generatedAt": "2026-12-15T23:17:34.954Z",
   "providers": [
     {
       "id": "smhi",
@@ -4245,8 +4245,8 @@
       "provider": "viva",
       "id": "22",
       "name": "Frej",
-      "lat": 65.5707,
-      "lon": 22.172,
+      "lat": 65.570658,
+      "lon": 22.172028,
       "stationType": "Sjöfartsverket ViVa",
       "locationSource": "ViVa station catalogue"
     },
