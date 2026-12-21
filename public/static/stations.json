@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:28:59.954Z",
+  "generatedAt": "2026-12-21T10:44:19.029Z",
   "providers": [
     {
       "id": "smhi",
@@ -3877,7 +3877,7 @@
       "provider": "viva",
       "id": "17",
       "name": "Atle",
-      "lat": 65.5717,
+      "lat": 65.5718,
       "lon": 22.171,
       "stationType": "Sjöfartsverket ViVa",
       "locationSource": "ViVa station catalogue"
