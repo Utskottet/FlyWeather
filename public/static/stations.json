@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:11:14.352Z",
+  "generatedAt": "2026-12-30T10:52:15.882Z",
   "providers": [
     {
       "id": "smhi",
@@ -4038,7 +4038,7 @@
       "id": "20",
       "name": "Ymer",
       "lat": 65.572722,
-      "lon": 22.170409,
+      "lon": 22.170414,
       "stationType": "Sjöfartsverket ViVa",
       "locationSource": "ViVa station catalogue"
     },
@@ -4148,7 +4148,7 @@
       "id": "21",
       "name": "Ale",
       "lat": 65.574464,
-      "lon": 22.169851,
+      "lon": 22.169853,
       "stationType": "Sjöfartsverket ViVa",
       "locationSource": "ViVa station catalogue"
     },
@@ -4257,8 +4257,8 @@
       "provider": "viva",
       "id": "22",
       "name": "Frej",
-      "lat": 65.570658,
-      "lon": 22.172003,
+      "lat": 65.57066,
+      "lon": 22.172002,
       "stationType": "Sjöfartsverket ViVa",
       "locationSource": "ViVa station catalogue"
     },
